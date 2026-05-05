@@ -1,0 +1,31 @@
+# AudioBookAI - CPU-friendly requirements
+# Tested with Python 3.10 / 3.11 on Windows (CPU)
+
+# Core ML
+torch>=2.0.0
+transformers>=4.36.0
+accelerate>=0.25.0
+# Speaker x-vectors are downloaded directly from the Hugging Face Hub (see
+# src/tts_engine.py::_ensure_xvectors_loaded). We used to rely on the
+# `datasets` library here, but `datasets>=4.0` removed script-based dataset
+# loaders and Matthijs/cmu-arctic-xvectors is script-backed.
+huggingface_hub>=0.20.0
+# Week 15: Parler-TTS Mini (not in all ``transformers`` wheels).
+parler-tts>=0.2.2
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Audio I/O
+soundfile>=0.12.1
+librosa>=0.10.0
+numpy>=1.24.0,<2.0.0
+
+# Text normalization
+num2words>=0.5.12
+
+# Evaluation
+jiwer>=3.0.0
+pandas>=2.0.0
+
+# UI
+gradio>=4.0.0

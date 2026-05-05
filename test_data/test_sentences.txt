@@ -1,0 +1,15 @@
+# One sentence per line. Lines starting with '#' are ignored.
+# These sentences intentionally stress numbers, currency, abbreviations,
+# long passages, and mixed punctuation so the baseline vs improved gap
+# is visible in the evaluation output.
+
+Dr. Smith met Mr. Jones on St. Patrick's Day to discuss the 2026 budget.
+The book cost $24.99, which was approximately 15% off the sticker price.
+NASA launched 3 satellites in 2021, and the API reported a 99.7% success rate.
+Prof. Garcia published her 12th paper on AI, focusing on TTS and LLM systems.
+The marathon runner finished in 2 hours, 47 minutes, and 13 seconds.
+In 1776, the founders signed a document that changed history; 250 years later, we still read it aloud.
+He owed her $1,250.00, payable by Jan. 15, 2027, at approximately 9:30 a.m.
+The CPU ran at 3.6 GHz while the GPU pushed 24 GB of memory; the WER dropped to 4.2%.
+She walked 5 km in the rain, carrying 12 lbs of groceries, and still made it home by 7 p.m.
+Chapter 4, pp. 112-118, describes the 19th-century reforms in surprising detail, e.g., labor laws, women's suffrage, and public schooling.
